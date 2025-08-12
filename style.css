@@ -1,0 +1,14 @@
+.red{
+    background-color: red;
+}
+.blue{
+    color: blue;
+}
+.brown{
+    background-color: antiquewhite;
+    margin: 25%;
+    padding: 4%;
+    border-bottom: 2px solid red;
+    border-left: 2px solid red;
+    border-right: 2px solid red;
+}
